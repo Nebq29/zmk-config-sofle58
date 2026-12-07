@@ -1,4 +1,4 @@
-# Sofle Choc 59 key 1 encoder
+# Sofle Choc 58 key 2 encoder
 
 Flash firmware:
 1. Keep both halves powered on.
