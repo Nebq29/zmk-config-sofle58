@@ -22,9 +22,9 @@ include:
   # Left half: ZMK Studio over Bluetooth only (no Studio USB interface, KVM-friendly).
   # KEEP_ALL makes every behavior available to pick in Studio, as the USB snippet did.
   - board: nice_nano_v2
-    shield: sofle_left nice_view_adapter nice_view
+    shield: sofle_left
     cmake-args: -DDTS_EXTRA_CPPFLAGS=-DZMK_BEHAVIORS_KEEP_ALL
   - board: nice_nano_v2
-    shield: sofle_right nice_view_adapter nice_view
+    shield: sofle_right
   - board: nice_nano_v2
     shield: settings_reset
